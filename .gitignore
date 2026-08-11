@@ -1,0 +1,65 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter / Dart / pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+.fvm/
+.flutter-versions
+
+# Test output
+coverage/
+test/failures/
+*.lcov
+
+# Symbolication
+app.*.symbols
+
+# Obfuscation
+app.*.map.json
+
+# Android build artefacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/local.properties
+
+# --- Secrets -----------------------------------------------------------------
+# This project ships no credentials today (see lib/core/config/app_config.dart),
+# but these are ignored up front so that adding a backend later cannot leak one
+# through an absent-minded `git add .`.
+*.env
+.env*
+!.env.example
+*.keystore
+*.jks
+key.properties
+/android/app/google-services.json
+/ios/Runner/GoogleService-Info.plist
+lib/**/firebase_options.dart
+secrets.dart

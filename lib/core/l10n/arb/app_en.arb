@@ -1,0 +1,201 @@
+{
+  "@@locale": "en",
+
+  "appName": "Hello Chat",
+  "@appName": {
+    "description": "Product name shown in the drawer wordmark and about section."
+  },
+
+  "navChats": "Chats",
+  "navContacts": "Contacts",
+  "navCalls": "Calls",
+  "navProfile": "Profile",
+
+  "actionRetry": "Try again",
+  "actionCancel": "Cancel",
+  "actionDelete": "Delete",
+  "actionArchive": "Archive",
+  "actionReply": "Reply",
+  "actionCopy": "Copy",
+  "actionForward": "Forward",
+  "actionPin": "Pin",
+  "actionUnpin": "Unpin",
+  "actionMute": "Mute",
+  "actionUnmute": "Unmute",
+  "actionMarkAsRead": "Mark as read",
+  "actionSearch": "Search",
+  "actionClear": "Clear",
+  "actionUndo": "Undo",
+  "actionOpenMenu": "Open menu",
+  "actionMoreOptions": "More options",
+
+  "errorNetworkTitle": "No connection",
+  "errorNetworkBody": "Check your internet connection and try again.",
+  "errorTimeoutTitle": "This is taking too long",
+  "errorTimeoutBody": "The server did not respond in time.",
+  "errorNotFoundTitle": "Not found",
+  "errorNotFoundBody": "This content is no longer available.",
+  "errorUnauthorizedTitle": "Access denied",
+  "errorUnauthorizedBody": "You do not have permission to view this.",
+  "errorCacheTitle": "Storage problem",
+  "errorCacheBody": "Saved data could not be read on this device.",
+  "errorUnexpectedTitle": "Something went wrong",
+  "errorUnexpectedBody": "An unexpected error occurred. Please try again.",
+
+  "conversationsSearchHint": "Search conversations",
+  "conversationsEmptyTitle": "No conversations yet",
+  "conversationsEmptyBody": "Start a chat and it will show up here.",
+  "conversationsNoResultsTitle": "No matches",
+  "conversationsNoResultsBody": "Nothing matched “{query}”.",
+  "@conversationsNoResultsBody": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+
+  "filterAll": "All",
+  "filterUnread": "Unread",
+  "filterGroups": "Groups",
+
+  "conversationArchived": "{name} archived",
+  "@conversationArchived": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "deleteConversationTitle": "Delete chat?",
+  "deleteConversationBody": "The conversation with {name} will be removed from this device.",
+  "@deleteConversationBody": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "newChat": "New chat",
+  "youPrefix": "You",
+  "presenceOnline": "Online",
+  "presenceLastSeenRecently": "Last seen recently",
+
+  "unreadMessagesCount": "{count, plural, =1{1 unread message} other{{count} unread messages}}",
+  "@unreadMessagesCount": {
+    "description": "Screen-reader label for the unread badge.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "conversationPinned": "Pinned",
+  "conversationMuted": "Muted",
+
+  "messageHint": "Message",
+  "actionSend": "Send",
+  "actionRecordVoice": "Record voice message",
+  "actionAttach": "Attach file",
+  "actionEmoji": "Insert emoji",
+  "actionCamera": "Take photo",
+  "actionVoiceCall": "Voice call",
+  "actionVideoCall": "Video call",
+
+  "messageCopied": "Message copied",
+  "messageDeleted": "This message was deleted",
+  "deleteMessageTitle": "Delete message?",
+  "deleteMessageBody": "This message will be removed for you.",
+  "replyingTo": "Replying to {name}",
+  "@replyingTo": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "threadEmptyTitle": "No messages yet",
+  "threadEmptyBody": "Say hello to start the conversation.",
+
+  "dateToday": "Today",
+  "dateYesterday": "Yesterday",
+
+  "messageStatusSent": "Sent",
+  "messageStatusDelivered": "Delivered",
+  "messageStatusRead": "Read",
+
+  "validationEmptyMessage": "Type a message first.",
+  "validationMessageTooLong": "Messages are limited to {max} characters.",
+  "@validationMessageTooLong": {
+    "placeholders": {
+      "max": { "type": "int" }
+    }
+  },
+
+  "contactsSearchHint": "Search name or number",
+  "contactsEmptyTitle": "No contacts",
+  "contactsEmptyBody": "Contacts you add will appear here.",
+  "contactsNoResultsTitle": "No contacts found",
+  "newContactTitle": "New contact",
+  "newContactSubtitle": "Add someone to your contacts",
+  "messageContact": "Message {name}",
+  "@messageContact": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "callsFilterAll": "All",
+  "callsFilterMissed": "Missed",
+  "callsEmptyTitle": "No calls yet",
+  "callsEmptyBody": "Your recent calls will appear here.",
+  "callsNoMissedTitle": "No missed calls",
+  "callsNoMissedBody": "You are all caught up.",
+  "callIncoming": "Incoming",
+  "callOutgoing": "Outgoing",
+  "callMissed": "Missed",
+
+  "profileRole": "Software Engineering Student",
+  "settingsAppearance": "Appearance",
+  "settingsTheme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsLanguage": "Language",
+  "languageSystem": "System default",
+  "languageEnglish": "English",
+  "languageArabic": "العربية",
+  "settingsAbout": "About",
+  "settingsVersion": "Version {version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": { "type": "String" }
+    }
+  },
+
+  "drawerSavedMessages": "Saved messages",
+  "drawerArchived": "Archived",
+  "drawerSettings": "Settings",
+  "drawerLogout": "Log out",
+
+  "semanticsAvatar": "{name} profile picture",
+  "@semanticsAvatar": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "semanticsConversationTile": "{name}. {preview}",
+  "@semanticsConversationTile": {
+    "description": "Combined label so a screen reader announces a conversation row as one unit.",
+    "placeholders": {
+      "name": { "type": "String" },
+      "preview": { "type": "String" }
+    }
+  },
+  "semanticsSentByMe": "You said: {message}",
+  "@semanticsSentByMe": {
+    "placeholders": {
+      "message": { "type": "String" }
+    }
+  },
+  "semanticsReceivedMessage": "{name} said: {message}",
+  "@semanticsReceivedMessage": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "message": { "type": "String" }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+name: hello_chat
+description: >-
+  A messaging client built with Flutter, structured around Clean Architecture
+  with a feature-first module layout.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management. Cubit is used over full Bloc because the app's
+  # interactions map to direct method calls rather than a meaningful event log.
+  flutter_bloc: ^9.1.1
+
+  # Value equality for entities and states, so Cubit state changes and widget
+  # rebuilds are driven by content rather than identity.
+  equatable: ^2.1.0
+
+  # Service locator, used only at the composition root. Everything below the
+  # root receives its dependencies through constructors.
+  get_it: ^9.2.1
+
+  # Declarative routing with typed route objects and unknown-route handling.
+  go_router: ^17.4.0
+
+  # Local persistence for user settings (theme mode, locale).
+  shared_preferences: ^2.5.5
+
+  # Locale-aware date and number formatting.
+  # Pinned by flutter_localizations from the SDK; do not raise independently.
+  intl: 0.20.2
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # Declarative Cubit state-sequence assertions.
+  bloc_test: ^10.0.0
+
+  # Test doubles without code generation.
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
+
+  # Generates lib/core/l10n/generated from the ARB files declared in l10n.yaml.
+  generate: true
+
+  fonts:
+    # Latin display face, used for the wordmark only.
+    - family: FacultyGlyphic
+      fonts:
+        - asset: assets/fonts/FacultyGlyphic-Regular.ttf
+
+    # Arabic face. Registered as a global fallback so Arabic renders
+    # identically across platforms instead of relying on system fonts.
+    - family: NotoKufiArabic
+      fonts:
+        - asset: assets/fonts/NotoKufiArabic-VariableFont_wght.ttf
